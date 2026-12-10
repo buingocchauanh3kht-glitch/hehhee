@@ -1,0 +1,6 @@
+{
+  "name": "Whispering Ribbon",
+  "description": "Nền tảng viết và gửi thư ẩn danh theo phong cách Coquette hồng pastel lãng mạn, nhẹ nhàng và hoài niệm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
